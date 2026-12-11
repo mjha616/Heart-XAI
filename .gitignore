@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+results/figures/
+results/logs/
+results/smoke/
+*.pkl
+.optuna/
+# data/splits/ IS tracked — split indices + fold file are required to verify the freeze hash on a clean clone
+# Optuna SQLite DBs in results/tuning/ ARE tracked for audit reproducibility
